@@ -1,0 +1,34 @@
+.construction {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  &__title {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 130%;
+    /* identical to box height, or 60px */
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    /* gray/900 */
+    color: #1e212c;
+  }
+  &__text {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    /* identical to box height, or 27px */
+    text-align: center;
+
+    /* gray/700 */
+    color: #787a80;
+  }
+}

@@ -1,0 +1,94 @@
+.some {
+  margin-top: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  &__title {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    /* identical to box height, or 60px */
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    /* gray/900 */
+    color: #1e212c;
+  }
+  &__cards {
+    display: flex;
+    gap: 40px;
+  }
+  &__card {
+    width: 150px;
+    height: 150px;
+    border: 5px solid #f89828;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &__card2 {
+    width: 150px;
+    height: 150px;
+    border: 5px solid #f52f6e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &__card3 {
+    width: 150px;
+    height: 150px;
+    border: 5px solid #5a87fc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &__card4 {
+    width: 150px;
+    height: 150px;
+    border: 5px solid #03cea4;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  &__text {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 150%;
+    /* identical to box height, or 48px */
+    display: flex;
+    align-items: center;
+    text-align: center;
+
+    /* gray/900 */
+    color: #1e212c;
+  }
+  &__text2 {
+    margin-top: 30px;
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    /* identical to box height, or 21px */
+    text-align: center;
+
+    /* gray/900 */
+    color: #1e212c;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+  }
+}

@@ -1,0 +1,276 @@
+.footer {
+  background-color: #1e212c;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  &__top {
+    display: flex;
+    margin-top: 50px;
+    gap: 60px;
+    &__left_text {
+      width: 330px;
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 10px;
+      line-height: 150%;
+      /* or 21px */
+
+      /* white */
+      color: #ffffff;
+
+      opacity: 0.6;
+    }
+    &__right {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      &_title {
+        font-family: "Arimo";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 150%;
+        /* identical to box height, or 36px */
+
+        /* white */
+        color: #ffffff;
+      }
+      input {
+        width: 295px;
+        height: 44px;
+        background: #f4f5f7;
+        /* gray/400 */
+        border: 1px solid #d7dadd;
+        border-radius: 4px;
+        height: 44px;
+        font-family: "Arimo";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 150%;
+        /* identical to box height, or 21px */
+
+        /* gray/600 */
+        color: #9a9ca5;
+      }
+      button {
+        width: 131px;
+        height: 44px;
+        background-color: #ff5a30;
+        border: none;
+        border-radius: 2px;
+        /* white */
+        color: #ffffff;
+
+        /* Inside auto layout */
+        flex: none;
+        order: 0;
+        flex-grow: 0;
+      }
+      &_text {
+        margin-top: 10px;
+        width: 430px;
+        font-family: "Arimo";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 150%;
+        /* or 18px */
+        display: flex;
+        align-items: center;
+
+        /* white */
+        color: #ffffff;
+
+        opacity: 0.6;
+      }
+    }
+  }
+  &__icon {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    i {
+      font-size: 20px;
+      color: white;
+    }
+  }
+  &__centr {
+    display: flex;
+    gap: 60px;
+    margin-top: 30px;
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    &__text1 {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 150%;
+      /* identical to box height, or 24px */
+      display: flex;
+      align-items: center;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: white;
+      /* white */
+      color: #ffffff;
+    }
+    &__tel {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    &__text2 {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 160%;
+      /* identical to box height, or 26px */
+
+      /* white */
+      color: #ffffff;
+
+      /* Inside auto layout */
+      flex: none;
+      order: 0;
+      flex-grow: 0;
+    }
+    &__text3 {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 160%;
+      /* identical to box height, or 26px */
+
+      /* white */
+      color: #ffffff;
+
+      opacity: 0.6;
+
+      /* Inside auto layout */
+      flex: none;
+      order: 1;
+      flex-grow: 0;
+    }
+    a {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 160%;
+      /* identical to box height, or 26px */
+
+      /* white */
+      color: #ffffff;
+
+      opacity: 0.6;
+
+      /* Inside auto layout */
+      flex: none;
+      order: 1;
+      flex-grow: 0;
+    }
+  }
+  &__card2__text {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    /* identical to box height, or 24px */
+    display: flex;
+    align-items: center;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    /* white */
+    color: #ffffff;
+  }
+  &__list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  &__link {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    /* identical to box height, or 26px */
+
+    /* white */
+    color: #ffffff;
+
+    opacity: 0.6;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+  }
+  &__bottom {
+    display: flex;
+    margin: 30px;
+    gap: 350px;
+    &__text {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 10px;
+      line-height: 150%;
+      /* identical to box height, or 24px */
+      display: flex;
+      align-items: center;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+
+      /* white */
+      color: #ffffff;
+    }
+    i {
+      color: #ff5a30;
+    }
+    &__right{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    &_icon{
+        width: 25px;
+        height: 25px;
+        background-color: #ff5a30;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        i{
+            color: white;
+            font-size: 25px;
+        }
+    }
+    &__text2 {
+      font-family: "Arimo";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 10px;
+      line-height: 150%;
+      /* identical to box height, or 24px */
+      display: flex;
+      align-items: center;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+
+      /* white */
+      color: #ffffff;
+    }
+  }
+}

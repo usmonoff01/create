@@ -1,0 +1,144 @@
+.intro {
+  height: 600px;
+  background-image: url(../images/bg-image.jpg);
+  background-size: cover;
+  position: relative;
+  &__continer {
+    position: absolute;
+    left: 250px;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  &__title {
+    width: 100px;
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 130%;
+    /* or 94px */
+    letter-spacing: 1px;
+
+    /* white */
+    color: #ffffff;
+    span {
+      color: #ff5a30;
+    }
+  }
+  &__text {
+    width: 450px;
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    /* or 30px */
+
+    /* white */
+    color: #ffffff;
+  }
+  &__bottom {
+    display: flex;
+    gap: 20px;
+  }
+  &__btn {
+    /* btn/outline/large */
+
+    box-sizing: border-box;
+
+    /* Auto layout */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 40px;
+    gap: 10px;
+
+    width: 278px;
+    height: 52px;
+
+    /* white */
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  &__btn2 {
+    width: 224px;
+    height: 42px;
+    background-color: #ff5a30;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+  }
+  &__son {
+    margin-top: 50px;
+  }
+  &__sonlar {
+    display: flex;
+    gap: 120px;
+  }
+  &__bir {
+    /* h3 */
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    /* identical to box height, or 42px */
+
+    /* white */
+    color: #ffffff;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  &__ikki {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    /* identical to box height, or 42px */
+
+    /* white */
+    color: #ffffff;
+
+    opacity: 0.6;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  &__cards {
+    display: flex;
+    gap: 5px;
+  }
+  &__card {
+    width: 138px;
+    border: 1px solid;
+    color: #ffffff;
+    border-radius: 5px;
+  }
+  &__card2 {
+    width: 128px;
+    height: 0px;
+
+    opacity: 0.3;
+    /* white */
+    border: 2px solid #ffffff;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    border-radius: 5px;
+  }
+}

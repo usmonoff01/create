@@ -1,0 +1,114 @@
+.browse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 150px;
+  &__title {
+    width: 700px;
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 130%;
+    /* or 60px */
+    display: flex;
+    align-items: center;
+
+    /* gray/900 */
+    color: #1e212c;
+  }
+  &__cards {
+    display: flex;
+    gap: 30px;
+    align-items: start;
+  }
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+  &__text {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    /* identical to box height, or 30px */
+    text-align: center;
+
+    /* gray/900 */
+    color: #1e212c;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  &__text2 {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    /* identical to box height, or 21px */
+    text-align: center;
+
+    /* gray/700 */
+    color: #787a80;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+  }
+  &__btn {
+    width: 172px;
+    height: 42px;
+    /* Auto layout */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    /* primary */
+    border: 1px solid #ff5a30;
+    color: #ff5a30;
+    border-radius: 4px;
+  }
+  &__continer {
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    gap: 40px;
+  }
+  &__subtitle {
+    font-family: "Arimo";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+    /* identical to box height, or 42px */
+    display: flex;
+    align-items: center;
+
+    /* gray/900 */
+    color: #1e212c;
+
+    /* Inside auto layout */
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+  }
+  &__btn1 {
+    width: 224px;
+    height: 52px;
+    background-color: #ff5a30;
+    border: none;
+    border-radius:6px ;
+    color: white;
+  }
+}
